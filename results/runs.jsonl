@@ -1,0 +1,130 @@
+
+{"key": "5b407fd65d7699c4c5bf3310bd30af260c4f9c371ae697d0724c6411eb4d5680", "run": 1, "result": {"accuracy": 0.9172, "fit_seconds": 385.70111820008606, "predict_seconds": 0.42504070000723004, "elapsed_time": 387.0222964999266, "iterations": {"0": [20], "1": [39], "2": [19], "3": [22], "4": [22], "5": [21], "6": [29], "7": [100], "8": [20], "9": [24]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "6cd73ab6bf739b45368c0c73a40c62d7254db63ea9f4f6d16e033f40d6a50512", "run": 0, "result": {"accuracy": 0.9178, "fit_seconds": 513.053993199952, "predict_seconds": 0.32612710003741086, "elapsed_time": 514.3924078999553, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "5b407fd65d7699c4c5bf3310bd30af260c4f9c371ae697d0724c6411eb4d5680", "run": 0, "result": {"accuracy": 0.9146, "fit_seconds": 517.5330471000634, "predict_seconds": 0.22325340006500483, "elapsed_time": 518.8194836999755, "iterations": {"0": [21], "1": [64], "2": [21], "3": [28], "4": [23], "5": [20], "6": [100], "7": [100], "8": [19], "9": [25]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations.", "Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "ed523ce35fef69005cc4e382c149fd1265951c3a911c788fbffdb08a778ba134", "run": 1, "result": {"accuracy": 0.9171, "fit_seconds": 772.6801670999266, "predict_seconds": 0.2182440001051873, "elapsed_time": 773.939583899919, "iterations": {"0": [11], "1": [11], "2": [11], "3": [11], "4": [11], "5": [14], "6": [11], "7": [11], "8": [10], "9": [11]}, "convergence_warnings": []}}
+
+{"key": "ed523ce35fef69005cc4e382c149fd1265951c3a911c788fbffdb08a778ba134", "run": 0, "result": {"accuracy": 0.9171, "fit_seconds": 793.7898019000422, "predict_seconds": 0.23100659996271133, "elapsed_time": 795.0377535999287, "iterations": {"0": [11], "1": [11], "2": [11], "3": [11], "4": [11], "5": [15], "6": [11], "7": [11], "8": [10], "9": [11]}, "convergence_warnings": []}}
+
+{"key": "6cd73ab6bf739b45368c0c73a40c62d7254db63ea9f4f6d16e033f40d6a50512", "run": 1, "result": {"accuracy": 0.9167, "fit_seconds": 521.9744606998283, "predict_seconds": 0.0696270999033004, "elapsed_time": 523.4808675998356, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "e0810ab6b50c9c131b0f91fc09037a4fbf7193d5ba8280ebef3b2be07de72c29", "run": 0, "result": {"accuracy": 0.9097, "fit_seconds": 689.9813435000833, "predict_seconds": 0.055572899989783764, "elapsed_time": 691.0440916998778, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "4fde2f02fcf5a5f86df1000527a3f41887bb8e4b40c08843ec2ece9303b32b3a", "run": 0, "result": {"accuracy": 0.945, "fit_seconds": 0.042981799924746156, "predict_seconds": 38.30240219994448, "elapsed_time": 39.08249209984206, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "4fde2f02fcf5a5f86df1000527a3f41887bb8e4b40c08843ec2ece9303b32b3a", "run": 1, "result": {"accuracy": 0.945, "fit_seconds": 0.05361180007457733, "predict_seconds": 37.006092900177464, "elapsed_time": 37.78047710005194, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "83d0fd7ebc6a5e9293e4c6c5d6e8e9d39fa61119bcebdd12aec7b8fa4e0e3f35", "run": 0, "result": {"accuracy": 0.9478, "fit_seconds": 8.348746999865398, "predict_seconds": 0.09565609996207058, "elapsed_time": 9.2682860000059, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "83d0fd7ebc6a5e9293e4c6c5d6e8e9d39fa61119bcebdd12aec7b8fa4e0e3f35", "run": 1, "result": {"accuracy": 0.951, "fit_seconds": 8.392117199953645, "predict_seconds": 0.10503289988264441, "elapsed_time": 9.360387000022456, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "d2e68695a89c44d367a9ef8dafc56be1be9d0655de80d22dada3aaaf2c29d68e", "run": 0, "result": {"accuracy": 0.9671, "fit_seconds": 39.511064199963585, "predict_seconds": 0.26230540010146797, "elapsed_time": 40.72094909986481, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "d2e68695a89c44d367a9ef8dafc56be1be9d0655de80d22dada3aaaf2c29d68e", "run": 1, "result": {"accuracy": 0.9678, "fit_seconds": 35.44393380009569, "predict_seconds": 0.21712230006232858, "elapsed_time": 36.384744100039825, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "9fd899b490f3bda008dbe38a9df3d2229e0cdff072abe71902b0b3b3ac862f51", "run": 0, "result": {"accuracy": 0.9587, "fit_seconds": 0.07272939989343286, "predict_seconds": 600.6527104999404, "elapsed_time": 601.7442637998611, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "e0810ab6b50c9c131b0f91fc09037a4fbf7193d5ba8280ebef3b2be07de72c29", "run": 1, "result": {"accuracy": 0.9146, "fit_seconds": 667.9588832000736, "predict_seconds": 0.06919919978827238, "elapsed_time": 669.0145841999911, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "9039a36679c3b6aa9d133fc8f494ca95c95081bf0aac40b47291553bf3f72a92", "run": 0, "result": {"accuracy": 0.9297, "fit_seconds": 110.43882120004855, "predict_seconds": 0.07049239985644817, "elapsed_time": 111.25705009978265, "iterations": {"None": [200]}, "convergence_warnings": ["Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet."]}}
+
+{"key": "9039a36679c3b6aa9d133fc8f494ca95c95081bf0aac40b47291553bf3f72a92", "run": 1, "result": {"accuracy": 0.929, "fit_seconds": 108.50466550001875, "predict_seconds": 0.06381350010633469, "elapsed_time": 109.37929300009273, "iterations": {"None": [198]}, "convergence_warnings": []}}
+
+{"key": "b27284fb53b8c9ef61067529b432d1463caf68d2f357335ff52f8dab5a4f0b56", "run": 0, "result": {"accuracy": 0.9703, "fit_seconds": 74.88471150002442, "predict_seconds": 0.10607159999199212, "elapsed_time": 75.72992089996114, "iterations": {"None": [49]}, "convergence_warnings": []}}
+
+{"key": "b27284fb53b8c9ef61067529b432d1463caf68d2f357335ff52f8dab5a4f0b56", "run": 1, "result": {"accuracy": 0.975, "fit_seconds": 67.1305818001274, "predict_seconds": 0.11670739995315671, "elapsed_time": 68.14969409978949, "iterations": {"None": [44]}, "convergence_warnings": []}}
+
+{"key": "9fd899b490f3bda008dbe38a9df3d2229e0cdff072abe71902b0b3b3ac862f51", "run": 1, "result": {"accuracy": 0.9587, "fit_seconds": 0.05335860000923276, "predict_seconds": 591.7967847001273, "elapsed_time": 592.660054899985, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "fc65f3aa0ce6f5632ddb2798ef7424868e17d90175515682d9e47734b436c058", "run": 0, "result": {"accuracy": 0.846, "fit_seconds": 445.5816816999577, "predict_seconds": 0.4583564999047667, "elapsed_time": 446.81553500005975, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "fc65f3aa0ce6f5632ddb2798ef7424868e17d90175515682d9e47734b436c058", "run": 1, "result": {"accuracy": 0.846, "fit_seconds": 449.27806669985875, "predict_seconds": 0.28265579999424517, "elapsed_time": 450.3663238999434, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "555d605495918d6db72bf300b680fb893f312a59a7cc8a8c671c401a30616a7a", "run": 0, "result": {"accuracy": 0.9665, "fit_seconds": 359.95370630011894, "predict_seconds": 121.69158210000023, "elapsed_time": 482.4929396000225, "iterations": {"None": [570, 1909, 1626, 1248, 1786, 1925, 1464, 1500, 1178, 1348, 1180, 846, 991, 1153, 1125, 1331, 900, 3535, 2298, 2449, 2949, 2627, 2838, 1972, 1656, 3197, 2013, 2656, 3062, 2174, 1819, 1882, 2305, 1760, 2935, 2379, 2083, 3154, 1973, 2036, 1873, 1607, 2044, 3670, 2189]}, "convergence_warnings": []}}
+
+{"key": "555d605495918d6db72bf300b680fb893f312a59a7cc8a8c671c401a30616a7a", "run": 1, "result": {"accuracy": 0.9664, "fit_seconds": 360.1146945001092, "predict_seconds": 128.78635190008208, "elapsed_time": 489.9065360999666, "iterations": {"None": [590, 1924, 1655, 1237, 1717, 1871, 1445, 1472, 1186, 1388, 1245, 868, 981, 1119, 1114, 1346, 891, 3468, 2270, 2447, 2955, 2647, 2833, 1961, 1652, 3225, 2010, 2641, 2991, 2212, 1839, 1963, 2283, 1762, 2927, 2315, 2062, 3204, 2007, 2081, 1881, 1610, 2054, 3702, 2208]}, "convergence_warnings": []}}
+
+{"key": "84f927977dc81cc69cf1366c6a3a25ecf04ae78eb8f8464d617b4794cd4c981e", "run": 0, "result": {"accuracy": 0.9727, "fit_seconds": 330.1150715998374, "predict_seconds": 108.52195109985769, "elapsed_time": 439.61260590003803, "iterations": {"None": [775, 2679, 2335, 1558, 2585, 2812, 1729, 2384, 1946, 2520, 2249, 1426, 1774, 1537, 1849, 2872, 1516, 5639, 3354, 3316, 3800, 4176, 4974, 2832, 2322, 6784, 2459, 3928, 7129, 4410, 2594, 2630, 3517, 2752, 6169, 4025, 2706, 5428, 3220, 2222, 2973, 1822, 3072, 8263, 4132]}, "convergence_warnings": []}}
+
+{"key": "84f927977dc81cc69cf1366c6a3a25ecf04ae78eb8f8464d617b4794cd4c981e", "run": 1, "result": {"accuracy": 0.9727, "fit_seconds": 325.1963398999069, "predict_seconds": 121.50558650004677, "elapsed_time": 447.5400831999723, "iterations": {"None": [773, 2697, 2348, 1561, 2687, 2801, 1754, 2442, 1888, 2597, 2212, 1488, 1683, 1570, 1804, 2858, 1584, 5682, 3320, 3352, 3695, 4060, 5071, 2831, 2312, 6808, 2551, 3977, 7000, 4285, 2595, 2675, 3623, 2677, 6419, 3957, 2631, 5415, 3218, 2262, 2998, 1844, 3061, 8153, 4203]}, "convergence_warnings": []}}
+
+{"key": "83d0fd7ebc6a5e9293e4c6c5d6e8e9d39fa61119bcebdd12aec7b8fa4e0e3f35", "run": 2, "result": {"accuracy": 0.9481, "fit_seconds": 7.418943100143224, "predict_seconds": 0.09352239989675581, "elapsed_time": 8.459674800047651, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "83d0fd7ebc6a5e9293e4c6c5d6e8e9d39fa61119bcebdd12aec7b8fa4e0e3f35", "run": 3, "result": {"accuracy": 0.9527, "fit_seconds": 8.226121400017291, "predict_seconds": 0.08346040011383593, "elapsed_time": 9.006687900051475, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "83d0fd7ebc6a5e9293e4c6c5d6e8e9d39fa61119bcebdd12aec7b8fa4e0e3f35", "run": 4, "result": {"accuracy": 0.946, "fit_seconds": 8.163238800130785, "predict_seconds": 0.0643951001111418, "elapsed_time": 9.004325299989432, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "b27284fb53b8c9ef61067529b432d1463caf68d2f357335ff52f8dab5a4f0b56", "run": 2, "result": {"accuracy": 0.9766, "fit_seconds": 67.24775149999186, "predict_seconds": 0.12437039986252785, "elapsed_time": 68.02813469991088, "iterations": {"None": [40]}, "convergence_warnings": []}}
+
+{"key": "b27284fb53b8c9ef61067529b432d1463caf68d2f357335ff52f8dab5a4f0b56", "run": 3, "result": {"accuracy": 0.9751, "fit_seconds": 65.56227650004439, "predict_seconds": 0.10254540015012026, "elapsed_time": 66.63342129997909, "iterations": {"None": [41]}, "convergence_warnings": []}}
+
+{"key": "b27284fb53b8c9ef61067529b432d1463caf68d2f357335ff52f8dab5a4f0b56", "run": 4, "result": {"accuracy": 0.9759, "fit_seconds": 59.9386147998739, "predict_seconds": 0.10256210016086698, "elapsed_time": 60.72118240012787, "iterations": {"None": [39]}, "convergence_warnings": []}}
+
+{"key": "6cd73ab6bf739b45368c0c73a40c62d7254db63ea9f4f6d16e033f40d6a50512", "run": 2, "result": {"accuracy": 0.9167, "fit_seconds": 487.6994543999899, "predict_seconds": 0.06012500007636845, "elapsed_time": 488.73509590001777, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "6cd73ab6bf739b45368c0c73a40c62d7254db63ea9f4f6d16e033f40d6a50512", "run": 4, "result": {"accuracy": 0.9175, "fit_seconds": 494.09506259998307, "predict_seconds": 0.05288379988633096, "elapsed_time": 495.0901677000802, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "6cd73ab6bf739b45368c0c73a40c62d7254db63ea9f4f6d16e033f40d6a50512", "run": 3, "result": {"accuracy": 0.9153, "fit_seconds": 497.3972480997909, "predict_seconds": 0.05484110000543296, "elapsed_time": 498.4611017999705, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "64648de46a751ea1bf1accc04306a38794ef77cd24e0088896ca0bb618a61914", "run": 0, "result": {"accuracy": 0.8342, "fit_seconds": 604.7912973000202, "predict_seconds": 0.28670980012975633, "elapsed_time": 605.9906211001799, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "64648de46a751ea1bf1accc04306a38794ef77cd24e0088896ca0bb618a61914", "run": 1, "result": {"accuracy": 0.838, "fit_seconds": 636.174937200034, "predict_seconds": 0.06867729988880455, "elapsed_time": 637.375263400143, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "37e9fe536ecb30ab407adf0a72768a330faec98ea23c9f0d5e1a6425ad1dfd87", "run": 0, "result": {"accuracy": 0.8535, "fit_seconds": 0.048961499938741326, "predict_seconds": 38.883346299873665, "elapsed_time": 40.012407100060955, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "95f2671b8783ff0f109505b096be9d80a1495e46e236101a5b155ee3c4fd1b07", "run": 1, "result": {"accuracy": 0.8396, "fit_seconds": 696.6410507000983, "predict_seconds": 0.20018950011581182, "elapsed_time": 697.7160948999226, "iterations": {"0": [10], "1": [11], "2": [12], "3": [12], "4": [12], "5": [12], "6": [10], "7": [12], "8": [9], "9": [11]}, "convergence_warnings": []}}
+
+{"key": "95f2671b8783ff0f109505b096be9d80a1495e46e236101a5b155ee3c4fd1b07", "run": 0, "result": {"accuracy": 0.8396, "fit_seconds": 730.5221938998438, "predict_seconds": 0.19025280000641942, "elapsed_time": 731.8297270999756, "iterations": {"0": [10], "1": [11], "2": [12], "3": [12], "4": [12], "5": [12], "6": [10], "7": [12], "8": [10], "9": [11]}, "convergence_warnings": []}}
+
+{"key": "37e9fe536ecb30ab407adf0a72768a330faec98ea23c9f0d5e1a6425ad1dfd87", "run": 1, "result": {"accuracy": 0.8535, "fit_seconds": 0.052628499921411276, "predict_seconds": 40.46488690003753, "elapsed_time": 41.29316769982688, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "01e97c3759043ee44e0178e7ca43ed0619cddf6f8ec84f31d3b679c958b94016", "run": 0, "result": {"accuracy": 0.8575, "fit_seconds": 17.489530300023034, "predict_seconds": 0.08806550013832748, "elapsed_time": 18.490254800068215, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "01e97c3759043ee44e0178e7ca43ed0619cddf6f8ec84f31d3b679c958b94016", "run": 1, "result": {"accuracy": 0.8596, "fit_seconds": 15.550371899968013, "predict_seconds": 0.08683559997007251, "elapsed_time": 16.629940699785948, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "01e97c3759043ee44e0178e7ca43ed0619cddf6f8ec84f31d3b679c958b94016", "run": 2, "result": {"accuracy": 0.8634, "fit_seconds": 15.422544699860737, "predict_seconds": 0.06451510009355843, "elapsed_time": 16.155662400182337, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "01e97c3759043ee44e0178e7ca43ed0619cddf6f8ec84f31d3b679c958b94016", "run": 3, "result": {"accuracy": 0.8562, "fit_seconds": 15.784031100105494, "predict_seconds": 0.07039409992285073, "elapsed_time": 16.46787459985353, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "01e97c3759043ee44e0178e7ca43ed0619cddf6f8ec84f31d3b679c958b94016", "run": 4, "result": {"accuracy": 0.8558, "fit_seconds": 15.417901400011033, "predict_seconds": 0.0656332999933511, "elapsed_time": 16.145823299884796, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "c54489b37cae75c28eb24501d9ccdf81deca8b30e7e008d04f75e36707ef8726", "run": 0, "result": {"accuracy": 0.8748, "fit_seconds": 76.99841160001233, "predict_seconds": 0.28756470000371337, "elapsed_time": 77.9582078999374, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "c54489b37cae75c28eb24501d9ccdf81deca8b30e7e008d04f75e36707ef8726", "run": 1, "result": {"accuracy": 0.8737, "fit_seconds": 81.75241849990562, "predict_seconds": 0.3172232999932021, "elapsed_time": 82.72988260001875, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "c54489b37cae75c28eb24501d9ccdf81deca8b30e7e008d04f75e36707ef8726", "run": 2, "result": {"accuracy": 0.8751, "fit_seconds": 79.92673209984787, "predict_seconds": 0.26122749992646277, "elapsed_time": 80.92213770002127, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "c54489b37cae75c28eb24501d9ccdf81deca8b30e7e008d04f75e36707ef8726", "run": 3, "result": {"accuracy": 0.8733, "fit_seconds": 76.1853791999165, "predict_seconds": 0.2802756999153644, "elapsed_time": 77.14743219991215, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "64648de46a751ea1bf1accc04306a38794ef77cd24e0088896ca0bb618a61914", "run": 2, "result": {"accuracy": 0.8344, "fit_seconds": 591.8073704999406, "predict_seconds": 0.06659019994549453, "elapsed_time": 592.7785986000672, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "64648de46a751ea1bf1accc04306a38794ef77cd24e0088896ca0bb618a61914", "run": 4, "result": {"accuracy": 0.8356, "fit_seconds": 549.3104810998775, "predict_seconds": 0.07037149998359382, "elapsed_time": 550.2584655000828, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "c54489b37cae75c28eb24501d9ccdf81deca8b30e7e008d04f75e36707ef8726", "run": 4, "result": {"accuracy": 0.874, "fit_seconds": 76.38349750009365, "predict_seconds": 0.2688043999951333, "elapsed_time": 77.33621679991484, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "64648de46a751ea1bf1accc04306a38794ef77cd24e0088896ca0bb618a61914", "run": 3, "result": {"accuracy": 0.8359, "fit_seconds": 616.0281485999003, "predict_seconds": 0.07507080002687871, "elapsed_time": 616.8419629998971, "iterations": {"None": [1000]}, "convergence_warnings": ["Liblinear failed to converge, increase the number of iterations."]}}
+
+{"key": "91e83dc3580ec809bc08be2f18a1ad4dfb992f24c0c15894e017753905763f1c", "run": 0, "result": {"accuracy": 0.8461, "fit_seconds": 119.21595859993249, "predict_seconds": 0.04514439986087382, "elapsed_time": 120.08772900002077, "iterations": {"None": [200]}, "convergence_warnings": ["Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet."]}}
+
+{"key": "91e83dc3580ec809bc08be2f18a1ad4dfb992f24c0c15894e017753905763f1c", "run": 1, "result": {"accuracy": 0.8469, "fit_seconds": 122.29235520004295, "predict_seconds": 0.05471239984035492, "elapsed_time": 123.15000570006669, "iterations": {"None": [200]}, "convergence_warnings": ["Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet."]}}
+
+{"key": "ea6d1ea76573570ceffe59a9d9516ddca5c6e1e49a42292d6b15c171a11283a2", "run": 1, "result": {"accuracy": 0.8815, "fit_seconds": 174.71840910008177, "predict_seconds": 0.09620200004428625, "elapsed_time": 175.63245250005275, "iterations": {"None": [115]}, "convergence_warnings": []}}
+
+{"key": "ea6d1ea76573570ceffe59a9d9516ddca5c6e1e49a42292d6b15c171a11283a2", "run": 0, "result": {"accuracy": 0.8831, "fit_seconds": 187.23242599982768, "predict_seconds": 0.11432169983163476, "elapsed_time": 187.95430570002645, "iterations": {"None": [123]}, "convergence_warnings": []}}
+
+{"key": "ea6d1ea76573570ceffe59a9d9516ddca5c6e1e49a42292d6b15c171a11283a2", "run": 2, "result": {"accuracy": 0.879, "fit_seconds": 144.5784008000046, "predict_seconds": 0.09783610003069043, "elapsed_time": 145.34719400014728, "iterations": {"None": [87]}, "convergence_warnings": []}}
+
+{"key": "ea6d1ea76573570ceffe59a9d9516ddca5c6e1e49a42292d6b15c171a11283a2", "run": 3, "result": {"accuracy": 0.8846, "fit_seconds": 240.60871479986235, "predict_seconds": 0.09572820016182959, "elapsed_time": 241.44058569986373, "iterations": {"None": [143]}, "convergence_warnings": []}}
+
+{"key": "61e073d50181cd43e7a9983a838eaae083dd039a8955824fbcc723703c806ddb", "run": 0, "result": {"accuracy": 0.8986, "fit_seconds": 363.0993655999191, "predict_seconds": 156.40940430015326, "elapsed_time": 520.1251974999905, "iterations": {"None": [2325, 6880, 9714, 3567, 952, 21726, 437, 3508, 879, 1476, 4447, 1425, 578, 2317, 275, 1324, 599, 5284, 19969, 968, 21340, 455, 3229, 819, 7860, 623, 9716, 325, 2549, 600, 729, 18436, 324, 2698, 648, 1216, 8044, 2622, 4813, 541, 4502, 985, 1653, 7689, 1713]}, "convergence_warnings": []}}
+
+{"key": "ea6d1ea76573570ceffe59a9d9516ddca5c6e1e49a42292d6b15c171a11283a2", "run": 4, "result": {"accuracy": 0.8809, "fit_seconds": 155.62764979992062, "predict_seconds": 0.10628190007992089, "elapsed_time": 156.35466030007228, "iterations": {"None": [93]}, "convergence_warnings": []}}
+
+{"key": "c03562e4ea8adf97c316727a190b518ef106740ccb4f0183ff26711fe6ff9dd2", "run": 0, "result": {"accuracy": 0.7947, "fit_seconds": 953.5101067998912, "predict_seconds": 0.1806002000812441, "elapsed_time": 954.580391000025, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "c03562e4ea8adf97c316727a190b518ef106740ccb4f0183ff26711fe6ff9dd2", "run": 1, "result": {"accuracy": 0.7947, "fit_seconds": 952.674253199948, "predict_seconds": 0.15011220006272197, "elapsed_time": 953.5930532999337, "iterations": {}, "convergence_warnings": []}}
+
+{"key": "61e073d50181cd43e7a9983a838eaae083dd039a8955824fbcc723703c806ddb", "run": 1, "result": {"accuracy": 0.8986, "fit_seconds": 345.00542700011283, "predict_seconds": 149.13142729992978, "elapsed_time": 494.86127340001985, "iterations": {"None": [2345, 7089, 9652, 3686, 980, 22002, 452, 3380, 896, 1464, 4305, 1387, 562, 2371, 287, 1381, 589, 5174, 20363, 952, 21446, 446, 3234, 822, 7606, 615, 9673, 306, 2520, 608, 709, 18239, 296, 2670, 669, 1211, 7791, 2682, 4722, 560, 4562, 992, 1646, 7853, 1687]}, "convergence_warnings": []}}
